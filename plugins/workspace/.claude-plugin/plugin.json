@@ -1,0 +1,8 @@
+{
+  "name": "workspace",
+  "displayName": "Workspace",
+  "version": "0.1.0",
+  "description": "Work in your workspaces and their apps at workspace.waylink.io",
+  "author": { "name": "GraphCore" },
+  "repository": "https://github.com/graphcore-org/graphcore-plugins"
+}

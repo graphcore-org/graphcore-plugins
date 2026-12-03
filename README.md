@@ -7,6 +7,7 @@ both Claude Code and Codex from the same directory.
 |---|---|
 | `toast` | Connects your agent to the Toast wedding app at `toast.graphcore.dev` |
 | `terminus` | Connects your agent to Terminus Painting's estimator at `terminuspainting.graphcore.dev` |
+| `workspace` | Connects your agent to your workspaces and their apps at `workspace.waylink.io` |
 
 ## Install
 
@@ -16,10 +17,10 @@ You need `git` installed; no GitHub account is required.
 
 ```
 /plugin marketplace add graphcore-org/graphcore-plugins
-/plugin install toast@graphcore      # or terminus@graphcore
+/plugin install toast@graphcore      # or terminus@graphcore, workspace@graphcore
 ```
 
-Then run `/mcp`, pick the plugin's server (`toast` or `terminus`) and sign in. A browser
+Then run `/mcp`, pick the plugin's server (`toast`, `terminus` or `workspace`) and sign in. A browser
 opens the GraphCore sign-in page.
 
 ### Codex
@@ -28,7 +29,7 @@ opens the GraphCore sign-in page.
 codex plugin marketplace add graphcore-org/graphcore-plugins
 ```
 
-Then install `toast` or `terminus` from the GraphCore marketplace and sign
+Then install `toast`, `terminus` or `workspace` from the GraphCore marketplace and sign
 in when prompted.
 
 ### Uploading photos from the Claude app
@@ -39,6 +40,8 @@ has to be an allowed site:
 1. Open **Settings** and go to **Capabilities**.
 2. Under **Allowed sites**, click **Add websites**.
 3. Enter `graphcore.dev` and click **Continue**.
+
+For Workspace, which uploads documents and diagrams, add `waylink.io` the same way.
 
 ## Layout
 
