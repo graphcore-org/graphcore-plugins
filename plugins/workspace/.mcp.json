@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "workspace": {
+      "type": "http",
+      "url": "https://workspace.waylink.io/mcp",
+      "oauth": {
+        "clientId": "graphcore-mcp",
+        "callbackPort": 8765
+      }
+    }
+  }
+}

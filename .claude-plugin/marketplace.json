@@ -14,6 +14,11 @@
       "name": "terminus",
       "source": "./plugins/terminus",
       "description": "Work with quotes in Terminus Painting's estimator app"
+    },
+    {
+      "name": "workspace",
+      "source": "./plugins/workspace",
+      "description": "Work in your workspaces and their apps at workspace.waylink.io"
     }
   ]
 }
